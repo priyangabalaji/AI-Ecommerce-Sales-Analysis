@@ -1,0 +1,501 @@
+Product_ID,Product_Name,Category,Unit_Price
+5001,Bluetooth Mouse 001,Electronics,8171.03
+5002,Comfort Backpack 002,Fashion,271.72
+5003,Essential Water Bottle 003,Home & Kitchen,11621.7
+5004,Hair Care Serum 004,Beauty,17086.97
+5005,Training Skipping Rope 005,Sports,22813.15
+5006,Practical AI Basics 006,Books,15054.87
+5007,Portable Power Bank 007,Electronics,9637.5
+5008,Casual Jacket 008,Fashion,18241.14
+5009,Multi-purpose Water Bottle 009,Home & Kitchen,17642.35
+5010,Daily Care Face Wash 010,Beauty,10398.96
+5011,Pro Yoga Mat 011,Sports,21379.1
+5012,Essential Business Skills 012,Books,6197.59
+5013,Portable Headphones 013,Electronics,4204.9
+5014,Premium Backpack 014,Fashion,17892.61
+5015,Compact Bedsheet 015,Home & Kitchen,13375.48
+5016,Hair Care Body Lotion 016,Beauty,21099.13
+5017,Outdoor Sports Bottle 017,Sports,22384.31
+5018,Practical AI Basics 018,Books,6861.18
+5019,Bluetooth Speaker 019,Electronics,15456.92
+5020,Classic Jeans 020,Fashion,23300.14
+5021,Stainless Storage Box 021,Home & Kitchen,18682.56
+5022,Glow Moisturizer 022,Beauty,11862.2
+5023,Training Running Gear 023,Sports,8010.88
+5024,Essential Excel Guide 024,Books,15725.92
+5025,Smart Mouse 025,Electronics,12583.35
+5026,Classic Shoes 026,Fashion,4775.76
+5027,Decorative Lamp 027,Home & Kitchen,19550.51
+5028,Herbal Serum 028,Beauty,18925.05
+5029,Fitness Sports Bottle 029,Sports,15977.08
+5030,Advanced AI Basics 030,Books,13491.59
+5031,Bluetooth Smart Watch 031,Electronics,20916.6
+5032,Comfort Backpack 032,Fashion,24575.63
+5033,Compact Cookware Set 033,Home & Kitchen,21798.75
+5034,Skin Care Moisturizer 034,Beauty,16312.45
+5035,Fitness Dumbbells 035,Sports,24676.33
+5036,Advanced Excel Guide 036,Books,10474.83
+5037,Digital Headphones 037,Electronics,6865.84
+5038,Premium Shoes 038,Fashion,4713.83
+5039,Stainless Cookware Set 039,Home & Kitchen,680.55
+5040,Herbal Face Wash 040,Beauty,11623.89
+5041,Active Running Gear 041,Sports,16669.73
+5042,Complete Python Handbook 042,Books,16378.86
+5043,Digital Mouse 043,Electronics,8777.42
+5044,Modern Shoes 044,Fashion,4330.51
+5045,Decorative Lamp 045,Home & Kitchen,24070.53
+5046,Glow Sunscreen 046,Beauty,2596.31
+5047,Pro Yoga Mat 047,Sports,16420.52
+5048,Practical Python Handbook 048,Books,4695.49
+5049,Bluetooth Headphones 049,Electronics,169.97
+5050,Casual Backpack 050,Fashion,9552.44
+5051,Decorative Water Bottle 051,Home & Kitchen,12859.06
+5052,Skin Care Sunscreen 052,Beauty,22829.03
+5053,Active Sports Bottle 053,Sports,7264.5
+5054,Learning Data Analytics Guide 054,Books,24738.21
+5055,Wireless Power Bank 055,Electronics,22836.33
+5056,Premium Jeans 056,Fashion,3731.3
+5057,Decorative Water Bottle 057,Home & Kitchen,6289.33
+5058,Glow Serum 058,Beauty,11802.77
+5059,Active Dumbbells 059,Sports,22546.79
+5060,Advanced Business Skills 060,Books,3306.51
+5061,Bluetooth Mouse 061,Electronics,10051.36
+5062,Classic Wallet 062,Fashion,21704.26
+5063,Essential Mixer 063,Home & Kitchen,24800.34
+5064,Daily Care Face Wash 064,Beauty,2790.35
+5065,Training Dumbbells 065,Sports,8210.61
+5066,Advanced Python Handbook 066,Books,13294.74
+5067,Bluetooth Mouse 067,Electronics,7099.35
+5068,Classic Wallet 068,Fashion,6977.72
+5069,Compact Water Bottle 069,Home & Kitchen,4192.18
+5070,Herbal Shampoo 070,Beauty,24335.64
+5071,Pro Sports Bottle 071,Sports,5635.28
+5072,Advanced Business Skills 072,Books,15200.36
+5073,Bluetooth Power Bank 073,Electronics,14994.33
+5074,Comfort Backpack 074,Fashion,8920.96
+5075,Stainless Storage Box 075,Home & Kitchen,11944.76
+5076,Herbal Shampoo 076,Beauty,19707.67
+5077,Training Running Gear 077,Sports,23229.04
+5078,Advanced Business Skills 078,Books,15215.37
+5079,Portable Mouse 079,Electronics,4572.83
+5080,Classic Wallet 080,Fashion,2761.1
+5081,Multi-purpose Storage Box 081,Home & Kitchen,16414.64
+5082,Herbal Serum 082,Beauty,21866.3
+5083,Outdoor Sports Bottle 083,Sports,4374.84
+5084,Practical Data Analytics Guide 084,Books,15896.83
+5085,Digital Mouse 085,Electronics,17083.41
+5086,Classic T-Shirt 086,Fashion,21897.76
+5087,Multi-purpose Mixer 087,Home & Kitchen,11515.06
+5088,Herbal Body Lotion 088,Beauty,7400.18
+5089,Pro Sports Bottle 089,Sports,8642.05
+5090,Complete Data Analytics Guide 090,Books,17106.37
+5091,Digital Smart Watch 091,Electronics,16191.14
+5092,Casual Jacket 092,Fashion,11468.78
+5093,Stainless Storage Box 093,Home & Kitchen,21849.0
+5094,Glow Serum 094,Beauty,11156.66
+5095,Training Yoga Mat 095,Sports,24447.55
+5096,Advanced Python Handbook 096,Books,21868.38
+5097,Digital Mouse 097,Electronics,11821.38
+5098,Premium Backpack 098,Fashion,6489.88
+5099,Multi-purpose Cookware Set 099,Home & Kitchen,324.61
+5100,Daily Care Serum 100,Beauty,18256.29
+5101,Outdoor Yoga Mat 101,Sports,16197.41
+5102,Complete SQL Workbook 102,Books,24327.29
+5103,Bluetooth Power Bank 103,Electronics,12317.57
+5104,Classic Wallet 104,Fashion,12326.59
+5105,Decorative Water Bottle 105,Home & Kitchen,7394.01
+5106,Glow Body Lotion 106,Beauty,3560.31
+5107,Outdoor Skipping Rope 107,Sports,5362.3
+5108,Advanced SQL Workbook 108,Books,17376.78
+5109,Digital Power Bank 109,Electronics,3271.96
+5110,Casual Jeans 110,Fashion,14751.35
+5111,Essential Mixer 111,Home & Kitchen,5698.66
+5112,Skin Care Shampoo 112,Beauty,13293.04
+5113,Fitness Gym Bag 113,Sports,12840.2
+5114,Complete Python Handbook 114,Books,9883.65
+5115,Portable Speaker 115,Electronics,3357.34
+5116,Modern Shoes 116,Fashion,16878.8
+5117,Decorative Storage Box 117,Home & Kitchen,20467.01
+5118,Skin Care Serum 118,Beauty,3610.24
+5119,Outdoor Dumbbells 119,Sports,2260.48
+5120,Advanced Excel Guide 120,Books,4483.16
+5121,Smart Smart Watch 121,Electronics,13311.12
+5122,Casual Jeans 122,Fashion,8534.75
+5123,Compact Bedsheet 123,Home & Kitchen,21424.54
+5124,Glow Shampoo 124,Beauty,5142.06
+5125,Pro Skipping Rope 125,Sports,9566.28
+5126,Advanced AI Basics 126,Books,17386.09
+5127,Digital Headphones 127,Electronics,15035.56
+5128,Casual Backpack 128,Fashion,9905.72
+5129,Multi-purpose Bedsheet 129,Home & Kitchen,16581.99
+5130,Herbal Sunscreen 130,Beauty,12675.55
+5131,Training Dumbbells 131,Sports,12124.37
+5132,Advanced AI Basics 132,Books,15206.69
+5133,Smart Headphones 133,Electronics,4841.84
+5134,Premium Jeans 134,Fashion,22427.16
+5135,Stainless Cookware Set 135,Home & Kitchen,21676.97
+5136,Hair Care Shampoo 136,Beauty,1273.12
+5137,Outdoor Gym Bag 137,Sports,17475.52
+5138,Advanced SQL Workbook 138,Books,399.54
+5139,Bluetooth Mouse 139,Electronics,6738.07
+5140,Modern T-Shirt 140,Fashion,24463.64
+5141,Compact Water Bottle 141,Home & Kitchen,17890.03
+5142,Hair Care Face Wash 142,Beauty,17754.95
+5143,Training Gym Bag 143,Sports,17214.86
+5144,Practical Python Handbook 144,Books,21386.97
+5145,Bluetooth Power Bank 145,Electronics,21548.79
+5146,Casual Jacket 146,Fashion,5375.98
+5147,Essential Bedsheet 147,Home & Kitchen,18289.98
+5148,Daily Care Body Lotion 148,Beauty,12346.69
+5149,Active Running Gear 149,Sports,4931.59
+5150,Advanced SQL Workbook 150,Books,15903.05
+5151,Digital Smart Watch 151,Electronics,20306.53
+5152,Comfort Wallet 152,Fashion,8106.36
+5153,Decorative Bedsheet 153,Home & Kitchen,20557.25
+5154,Skin Care Serum 154,Beauty,23977.4
+5155,Pro Sports Bottle 155,Sports,23085.46
+5156,Learning SQL Workbook 156,Books,6827.59
+5157,Smart Power Bank 157,Electronics,18039.87
+5158,Classic Backpack 158,Fashion,13528.29
+5159,Stainless Cookware Set 159,Home & Kitchen,2246.43
+5160,Hair Care Serum 160,Beauty,6943.64
+5161,Fitness Running Gear 161,Sports,12519.09
+5162,Practical Business Skills 162,Books,13203.59
+5163,Bluetooth Headphones 163,Electronics,6785.21
+5164,Classic Shoes 164,Fashion,11622.61
+5165,Essential Water Bottle 165,Home & Kitchen,18508.62
+5166,Hair Care Face Wash 166,Beauty,364.2
+5167,Pro Running Gear 167,Sports,13004.52
+5168,Complete AI Basics 168,Books,693.89
+5169,Bluetooth Power Bank 169,Electronics,5642.77
+5170,Premium Backpack 170,Fashion,19547.54
+5171,Compact Bedsheet 171,Home & Kitchen,24690.0
+5172,Hair Care Body Lotion 172,Beauty,9198.26
+5173,Outdoor Running Gear 173,Sports,10585.17
+5174,Learning Business Skills 174,Books,20036.66
+5175,Wireless Headphones 175,Electronics,11780.11
+5176,Casual Wallet 176,Fashion,11783.8
+5177,Stainless Bedsheet 177,Home & Kitchen,23401.9
+5178,Daily Care Serum 178,Beauty,22217.89
+5179,Outdoor Running Gear 179,Sports,7892.34
+5180,Complete AI Basics 180,Books,8520.98
+5181,Portable Mouse 181,Electronics,24107.51
+5182,Modern Jacket 182,Fashion,20258.52
+5183,Essential Water Bottle 183,Home & Kitchen,22013.59
+5184,Skin Care Body Lotion 184,Beauty,18997.38
+5185,Active Dumbbells 185,Sports,524.44
+5186,Complete AI Basics 186,Books,20686.38
+5187,Portable Speaker 187,Electronics,22056.82
+5188,Premium Wallet 188,Fashion,11082.09
+5189,Compact Water Bottle 189,Home & Kitchen,7454.98
+5190,Glow Face Wash 190,Beauty,22616.13
+5191,Outdoor Dumbbells 191,Sports,16389.55
+5192,Learning Business Skills 192,Books,5159.39
+5193,Digital Speaker 193,Electronics,15472.92
+5194,Premium Jacket 194,Fashion,21499.76
+5195,Multi-purpose Bedsheet 195,Home & Kitchen,12210.31
+5196,Glow Shampoo 196,Beauty,8542.61
+5197,Training Yoga Mat 197,Sports,16542.32
+5198,Learning AI Basics 198,Books,9730.16
+5199,Wireless Mouse 199,Electronics,20855.47
+5200,Comfort Shoes 200,Fashion,24380.1
+5201,Essential Lamp 201,Home & Kitchen,13548.44
+5202,Skin Care Shampoo 202,Beauty,4455.01
+5203,Training Running Gear 203,Sports,15268.42
+5204,Essential Excel Guide 204,Books,6364.6
+5205,Digital Keyboard 205,Electronics,8423.06
+5206,Casual Wallet 206,Fashion,22591.33
+5207,Compact Cookware Set 207,Home & Kitchen,13991.64
+5208,Herbal Body Lotion 208,Beauty,21568.98
+5209,Outdoor Gym Bag 209,Sports,19693.8
+5210,Learning AI Basics 210,Books,10991.9
+5211,Bluetooth Power Bank 211,Electronics,16044.86
+5212,Classic Jeans 212,Fashion,19085.82
+5213,Decorative Storage Box 213,Home & Kitchen,15309.75
+5214,Glow Face Wash 214,Beauty,18548.16
+5215,Pro Skipping Rope 215,Sports,7095.73
+5216,Learning SQL Workbook 216,Books,3044.41
+5217,Wireless Power Bank 217,Electronics,14943.83
+5218,Classic Jeans 218,Fashion,19709.76
+5219,Essential Water Bottle 219,Home & Kitchen,3836.04
+5220,Skin Care Serum 220,Beauty,5567.61
+5221,Fitness Gym Bag 221,Sports,9681.82
+5222,Practical SQL Workbook 222,Books,3469.76
+5223,Wireless Speaker 223,Electronics,10015.52
+5224,Modern Wallet 224,Fashion,22666.61
+5225,Decorative Water Bottle 225,Home & Kitchen,16664.71
+5226,Daily Care Face Wash 226,Beauty,10774.44
+5227,Outdoor Dumbbells 227,Sports,18872.65
+5228,Complete Business Skills 228,Books,16078.9
+5229,Wireless Headphones 229,Electronics,3478.39
+5230,Modern Jacket 230,Fashion,8035.49
+5231,Essential Cookware Set 231,Home & Kitchen,16690.93
+5232,Herbal Body Lotion 232,Beauty,551.68
+5233,Active Dumbbells 233,Sports,771.01
+5234,Complete AI Basics 234,Books,10335.06
+5235,Digital Power Bank 235,Electronics,13656.32
+5236,Modern Jacket 236,Fashion,17035.46
+5237,Stainless Cookware Set 237,Home & Kitchen,21966.69
+5238,Herbal Sunscreen 238,Beauty,4555.51
+5239,Training Gym Bag 239,Sports,5695.3
+5240,Learning Business Skills 240,Books,7483.13
+5241,Wireless Mouse 241,Electronics,2992.47
+5242,Casual Jacket 242,Fashion,5230.88
+5243,Decorative Water Bottle 243,Home & Kitchen,12214.38
+5244,Skin Care Body Lotion 244,Beauty,14175.69
+5245,Active Sports Bottle 245,Sports,15776.09
+5246,Practical AI Basics 246,Books,3580.38
+5247,Wireless Power Bank 247,Electronics,22602.21
+5248,Classic T-Shirt 248,Fashion,19127.81
+5249,Stainless Lamp 249,Home & Kitchen,21539.16
+5250,Hair Care Moisturizer 250,Beauty,2027.96
+5251,Pro Gym Bag 251,Sports,14361.06
+5252,Complete Business Skills 252,Books,22454.0
+5253,Digital Mouse 253,Electronics,24052.87
+5254,Casual Jacket 254,Fashion,23703.21
+5255,Essential Bedsheet 255,Home & Kitchen,19692.69
+5256,Skin Care Body Lotion 256,Beauty,15665.81
+5257,Active Dumbbells 257,Sports,19879.96
+5258,Practical AI Basics 258,Books,665.1
+5259,Wireless Speaker 259,Electronics,12694.91
+5260,Classic Shoes 260,Fashion,272.01
+5261,Essential Storage Box 261,Home & Kitchen,1301.54
+5262,Skin Care Serum 262,Beauty,11515.51
+5263,Training Running Gear 263,Sports,21345.77
+5264,Essential Python Handbook 264,Books,17337.91
+5265,Bluetooth Power Bank 265,Electronics,17622.34
+5266,Modern Shoes 266,Fashion,3362.39
+5267,Multi-purpose Water Bottle 267,Home & Kitchen,7204.83
+5268,Hair Care Serum 268,Beauty,16887.65
+5269,Fitness Sports Bottle 269,Sports,407.79
+5270,Essential AI Basics 270,Books,12495.49
+5271,Portable Speaker 271,Electronics,22549.69
+5272,Classic Shoes 272,Fashion,2593.65
+5273,Multi-purpose Mixer 273,Home & Kitchen,5679.67
+5274,Herbal Serum 274,Beauty,16565.96
+5275,Active Running Gear 275,Sports,15079.95
+5276,Advanced Data Analytics Guide 276,Books,3597.63
+5277,Smart Mouse 277,Electronics,13157.03
+5278,Modern T-Shirt 278,Fashion,11444.5
+5279,Multi-purpose Cookware Set 279,Home & Kitchen,10552.5
+5280,Glow Sunscreen 280,Beauty,11284.72
+5281,Training Sports Bottle 281,Sports,23736.78
+5282,Advanced Data Analytics Guide 282,Books,16999.53
+5283,Digital Mouse 283,Electronics,13526.3
+5284,Casual Backpack 284,Fashion,19714.54
+5285,Stainless Water Bottle 285,Home & Kitchen,19340.8
+5286,Glow Face Wash 286,Beauty,9038.15
+5287,Outdoor Gym Bag 287,Sports,14041.39
+5288,Learning Data Analytics Guide 288,Books,16006.42
+5289,Bluetooth Keyboard 289,Electronics,12939.18
+5290,Casual Wallet 290,Fashion,17024.17
+5291,Compact Bedsheet 291,Home & Kitchen,6796.29
+5292,Daily Care Sunscreen 292,Beauty,13032.11
+5293,Pro Yoga Mat 293,Sports,1650.59
+5294,Practical Python Handbook 294,Books,13908.62
+5295,Smart Headphones 295,Electronics,1391.66
+5296,Premium T-Shirt 296,Fashion,2439.73
+5297,Compact Bedsheet 297,Home & Kitchen,9706.7
+5298,Herbal Shampoo 298,Beauty,6828.96
+5299,Training Gym Bag 299,Sports,998.05
+5300,Learning Business Skills 300,Books,23934.97
+5301,Bluetooth Smart Watch 301,Electronics,10021.79
+5302,Classic Shoes 302,Fashion,2043.67
+5303,Essential Storage Box 303,Home & Kitchen,3233.75
+5304,Herbal Moisturizer 304,Beauty,2214.47
+5305,Active Running Gear 305,Sports,15917.3
+5306,Practical Python Handbook 306,Books,14933.26
+5307,Wireless Power Bank 307,Electronics,8550.19
+5308,Classic Wallet 308,Fashion,1314.59
+5309,Decorative Lamp 309,Home & Kitchen,18738.31
+5310,Glow Sunscreen 310,Beauty,17594.98
+5311,Active Running Gear 311,Sports,18044.35
+5312,Learning Business Skills 312,Books,11050.49
+5313,Portable Speaker 313,Electronics,22081.84
+5314,Comfort T-Shirt 314,Fashion,16497.37
+5315,Compact Bedsheet 315,Home & Kitchen,19546.43
+5316,Daily Care Shampoo 316,Beauty,20190.42
+5317,Pro Skipping Rope 317,Sports,11852.28
+5318,Learning Python Handbook 318,Books,18431.61
+5319,Digital Headphones 319,Electronics,16453.32
+5320,Classic Jeans 320,Fashion,11932.4
+5321,Compact Bedsheet 321,Home & Kitchen,5773.1
+5322,Daily Care Shampoo 322,Beauty,19801.2
+5323,Pro Gym Bag 323,Sports,21738.86
+5324,Essential Data Analytics Guide 324,Books,8942.41
+5325,Smart Mouse 325,Electronics,5748.76
+5326,Classic Backpack 326,Fashion,3894.41
+5327,Essential Mixer 327,Home & Kitchen,4521.33
+5328,Herbal Serum 328,Beauty,4221.37
+5329,Pro Sports Bottle 329,Sports,22441.38
+5330,Complete Python Handbook 330,Books,5313.42
+5331,Wireless Keyboard 331,Electronics,21967.54
+5332,Casual Wallet 332,Fashion,24925.0
+5333,Essential Mixer 333,Home & Kitchen,18752.47
+5334,Herbal Serum 334,Beauty,14535.63
+5335,Pro Sports Bottle 335,Sports,24579.75
+5336,Complete AI Basics 336,Books,14928.46
+5337,Wireless Mouse 337,Electronics,14753.22
+5338,Modern T-Shirt 338,Fashion,1500.44
+5339,Essential Cookware Set 339,Home & Kitchen,1297.4
+5340,Daily Care Body Lotion 340,Beauty,18470.76
+5341,Pro Gym Bag 341,Sports,6063.42
+5342,Complete SQL Workbook 342,Books,14867.28
+5343,Bluetooth Keyboard 343,Electronics,20205.33
+5344,Modern Shoes 344,Fashion,8912.72
+5345,Multi-purpose Water Bottle 345,Home & Kitchen,5932.31
+5346,Skin Care Shampoo 346,Beauty,13434.39
+5347,Outdoor Skipping Rope 347,Sports,24251.24
+5348,Essential Business Skills 348,Books,24592.21
+5349,Portable Smart Watch 349,Electronics,5218.01
+5350,Modern Backpack 350,Fashion,19642.5
+5351,Multi-purpose Cookware Set 351,Home & Kitchen,12915.1
+5352,Skin Care Moisturizer 352,Beauty,11854.12
+5353,Outdoor Yoga Mat 353,Sports,13014.06
+5354,Essential Data Analytics Guide 354,Books,24202.89
+5355,Smart Keyboard 355,Electronics,18505.59
+5356,Modern Jeans 356,Fashion,14612.68
+5357,Compact Bedsheet 357,Home & Kitchen,23791.13
+5358,Skin Care Moisturizer 358,Beauty,12874.67
+5359,Pro Sports Bottle 359,Sports,21117.02
+5360,Complete AI Basics 360,Books,16840.29
+5361,Digital Speaker 361,Electronics,539.52
+5362,Modern Wallet 362,Fashion,16304.33
+5363,Decorative Mixer 363,Home & Kitchen,17677.02
+5364,Daily Care Body Lotion 364,Beauty,8436.67
+5365,Training Skipping Rope 365,Sports,15552.36
+5366,Advanced Data Analytics Guide 366,Books,14946.46
+5367,Wireless Mouse 367,Electronics,22763.86
+5368,Classic T-Shirt 368,Fashion,9638.07
+5369,Stainless Water Bottle 369,Home & Kitchen,6356.35
+5370,Skin Care Moisturizer 370,Beauty,20719.15
+5371,Outdoor Sports Bottle 371,Sports,11260.19
+5372,Complete Data Analytics Guide 372,Books,2417.36
+5373,Digital Power Bank 373,Electronics,4031.43
+5374,Premium T-Shirt 374,Fashion,13985.69
+5375,Decorative Water Bottle 375,Home & Kitchen,20160.43
+5376,Herbal Serum 376,Beauty,10602.69
+5377,Pro Gym Bag 377,Sports,21766.86
+5378,Practical Business Skills 378,Books,2260.46
+5379,Portable Speaker 379,Electronics,7555.57
+5380,Premium Shoes 380,Fashion,9531.34
+5381,Compact Storage Box 381,Home & Kitchen,423.46
+5382,Daily Care Moisturizer 382,Beauty,20613.16
+5383,Training Dumbbells 383,Sports,22533.34
+5384,Essential Excel Guide 384,Books,17344.94
+5385,Digital Speaker 385,Electronics,4272.11
+5386,Casual Wallet 386,Fashion,17873.31
+5387,Multi-purpose Bedsheet 387,Home & Kitchen,4476.83
+5388,Daily Care Serum 388,Beauty,21101.89
+5389,Outdoor Gym Bag 389,Sports,18429.64
+5390,Learning SQL Workbook 390,Books,10992.38
+5391,Portable Keyboard 391,Electronics,13675.18
+5392,Modern Jacket 392,Fashion,23497.96
+5393,Compact Lamp 393,Home & Kitchen,20147.47
+5394,Hair Care Serum 394,Beauty,20730.04
+5395,Active Gym Bag 395,Sports,17079.15
+5396,Practical Data Analytics Guide 396,Books,9648.16
+5397,Smart Smart Watch 397,Electronics,17009.19
+5398,Comfort Backpack 398,Fashion,267.84
+5399,Essential Storage Box 399,Home & Kitchen,16565.1
+5400,Glow Serum 400,Beauty,18398.86
+5401,Pro Skipping Rope 401,Sports,9581.67
+5402,Essential Python Handbook 402,Books,5133.54
+5403,Portable Mouse 403,Electronics,18275.62
+5404,Modern Jeans 404,Fashion,24599.78
+5405,Stainless Mixer 405,Home & Kitchen,21306.86
+5406,Daily Care Shampoo 406,Beauty,21018.46
+5407,Outdoor Yoga Mat 407,Sports,14007.3
+5408,Essential Excel Guide 408,Books,19107.14
+5409,Bluetooth Power Bank 409,Electronics,19718.35
+5410,Classic Jacket 410,Fashion,12921.45
+5411,Compact Lamp 411,Home & Kitchen,4934.03
+5412,Skin Care Shampoo 412,Beauty,24959.19
+5413,Active Skipping Rope 413,Sports,15234.38
+5414,Essential SQL Workbook 414,Books,533.82
+5415,Smart Keyboard 415,Electronics,5718.26
+5416,Modern Shoes 416,Fashion,971.28
+5417,Multi-purpose Lamp 417,Home & Kitchen,13898.06
+5418,Herbal Serum 418,Beauty,19010.23
+5419,Training Sports Bottle 419,Sports,16235.3
+5420,Advanced Excel Guide 420,Books,12360.98
+5421,Smart Power Bank 421,Electronics,267.8
+5422,Premium Backpack 422,Fashion,22208.4
+5423,Decorative Water Bottle 423,Home & Kitchen,8384.75
+5424,Glow Shampoo 424,Beauty,3738.91
+5425,Pro Dumbbells 425,Sports,1839.72
+5426,Learning Business Skills 426,Books,23405.69
+5427,Digital Power Bank 427,Electronics,12544.75
+5428,Comfort Shoes 428,Fashion,843.43
+5429,Essential Water Bottle 429,Home & Kitchen,4675.7
+5430,Glow Moisturizer 430,Beauty,2455.17
+5431,Training Running Gear 431,Sports,3728.9
+5432,Essential Excel Guide 432,Books,23098.53
+5433,Digital Headphones 433,Electronics,21022.39
+5434,Classic Wallet 434,Fashion,15132.2
+5435,Stainless Water Bottle 435,Home & Kitchen,16313.53
+5436,Hair Care Face Wash 436,Beauty,22400.4
+5437,Outdoor Dumbbells 437,Sports,6052.96
+5438,Complete Data Analytics Guide 438,Books,5432.06
+5439,Bluetooth Speaker 439,Electronics,11126.28
+5440,Comfort Jacket 440,Fashion,3464.54
+5441,Compact Lamp 441,Home & Kitchen,22701.95
+5442,Glow Sunscreen 442,Beauty,4053.18
+5443,Active Running Gear 443,Sports,14091.22
+5444,Advanced SQL Workbook 444,Books,15345.97
+5445,Digital Smart Watch 445,Electronics,9891.75
+5446,Modern Jacket 446,Fashion,3339.8
+5447,Compact Bedsheet 447,Home & Kitchen,3676.08
+5448,Skin Care Serum 448,Beauty,1703.07
+5449,Active Sports Bottle 449,Sports,10090.03
+5450,Advanced Business Skills 450,Books,13703.86
+5451,Smart Smart Watch 451,Electronics,23755.52
+5452,Comfort Shoes 452,Fashion,17036.95
+5453,Multi-purpose Bedsheet 453,Home & Kitchen,1205.63
+5454,Skin Care Face Wash 454,Beauty,8678.24
+5455,Pro Yoga Mat 455,Sports,4292.78
+5456,Advanced SQL Workbook 456,Books,12903.56
+5457,Smart Keyboard 457,Electronics,1716.9
+5458,Comfort Backpack 458,Fashion,11225.16
+5459,Compact Water Bottle 459,Home & Kitchen,415.49
+5460,Skin Care Body Lotion 460,Beauty,4871.13
+5461,Outdoor Running Gear 461,Sports,20231.96
+5462,Practical Python Handbook 462,Books,9314.61
+5463,Digital Mouse 463,Electronics,15710.04
+5464,Modern Jacket 464,Fashion,8432.49
+5465,Compact Bedsheet 465,Home & Kitchen,8275.15
+5466,Skin Care Moisturizer 466,Beauty,10193.37
+5467,Fitness Gym Bag 467,Sports,3296.92
+5468,Learning AI Basics 468,Books,18527.69
+5469,Wireless Speaker 469,Electronics,21793.68
+5470,Modern Wallet 470,Fashion,22904.32
+5471,Decorative Water Bottle 471,Home & Kitchen,6452.81
+5472,Herbal Shampoo 472,Beauty,17468.88
+5473,Training Yoga Mat 473,Sports,19068.21
+5474,Essential Python Handbook 474,Books,21236.74
+5475,Wireless Speaker 475,Electronics,533.52
+5476,Modern Jacket 476,Fashion,9752.3
+5477,Decorative Lamp 477,Home & Kitchen,23836.89
+5478,Herbal Sunscreen 478,Beauty,22976.99
+5479,Active Yoga Mat 479,Sports,11894.07
+5480,Advanced Business Skills 480,Books,24863.02
+5481,Bluetooth Speaker 481,Electronics,14822.02
+5482,Casual Backpack 482,Fashion,21336.32
+5483,Multi-purpose Cookware Set 483,Home & Kitchen,15910.5
+5484,Hair Care Serum 484,Beauty,8826.41
+5485,Active Skipping Rope 485,Sports,14627.1
+5486,Practical Data Analytics Guide 486,Books,21006.86
+5487,Portable Keyboard 487,Electronics,23833.03
+5488,Comfort Shoes 488,Fashion,8012.17
+5489,Stainless Storage Box 489,Home & Kitchen,22748.68
+5490,Daily Care Sunscreen 490,Beauty,5470.75
+5491,Pro Running Gear 491,Sports,3677.08
+5492,Learning Excel Guide 492,Books,12374.58
+5493,Smart Headphones 493,Electronics,18594.22
+5494,Casual Jacket 494,Fashion,209.01
+5495,Stainless Bedsheet 495,Home & Kitchen,23413.37
+5496,Daily Care Face Wash 496,Beauty,15018.18
+5497,Training Dumbbells 497,Sports,13747.31
+5498,Learning Business Skills 498,Books,22100.53
+5499,Smart Smart Watch 499,Electronics,18498.51
+5500,Classic Jeans 500,Fashion,23818.46
